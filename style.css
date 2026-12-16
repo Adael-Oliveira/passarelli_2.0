@@ -372,3 +372,10 @@ footer {
     display: block;
     margin: 0 auto;          /* centraliza se necessário */
 }
+
+/* Respeita quem prefere menos movimento e garante conteúdo visível */
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .fade-in, .fade-in-left, .fade-in-right { opacity: 1; transform: none; transition: none; }
+    * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
