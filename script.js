@@ -1,5 +1,5 @@
 /**
- * Script para funcionalidades interativas do site Agência Moderna
+ * Script para funcionalidades interativas do site PENSA
  *
  * 1. Cabeçalho Inteligente: Oculta ao rolar para baixo, mostra ao rolar para cima.
  * 2. Animação de Entrada: Adiciona a classe 'visible' em elementos quando eles entram na tela.
